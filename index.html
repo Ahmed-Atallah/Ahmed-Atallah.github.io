@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<!--
+  Portfolio & Web Studio — Designed & Engineered by Ahmed Atallah
+  Copyright (c) 2026 Ahmed Atallah. All rights reserved.
+-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="author" content="Ahmed Atallah" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Atallah | أحمد عطا الله — Web Designer &amp; Developer</title>
+  <meta name="description" content="Ahmed Atallah — Web Designer &amp; Developer crafting fast, refined, bilingual websites and web applications." />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070b14'/%3E%3Crect x='3' y='3' width='58' height='58' rx='14' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='%23d4af37'%3EA%3C/text%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ahmed-atallah.github.io/" />
+  <meta property="og:site_name" content="Ahmed Atallah Studio" />
+  <meta property="og:title" content="Ahmed Atallah | Web Designer &amp; Developer" />
+  <meta property="og:description" content="Designing &amp; engineering fast, refined, bilingual websites &amp; web apps for modern businesses." />
+  <meta property="og:image" content="https://ahmed-atallah.github.io/preview.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ahmed Atallah | Web Designer &amp; Developer" />
+  <meta name="twitter:description" content="Designing &amp; engineering fast, refined, bilingual websites &amp; web apps for modern businesses." />
+  <meta name="twitter:image" content="https://ahmed-atallah.github.io/preview.jpg" />
+  <link rel="canonical" href="https://ahmed-atallah.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Atallah",
+    "alternateName": "أحمد عطا الله",
+    "jobTitle": "Web Designer & Developer",
+    "url": "https://ahmed-atallah.github.io/",
+    "image": "https://ahmed-atallah.github.io/preview.jpg",
+    "email": "mailto:ahmed.atallah.ib@gmail.com",
+    "sameAs": [
+      "https://ahmed-atallah.github.io/"
+    ]
+  }
+  </script>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans antialiased min-h-screen relative">
+  <div class="editorial-glow"></div>
+
+  <!-- Hidden Admin Bar (Visible ONLY when unlocked) -->
+  <div id="adminBar" class="hidden relative z-50 bg-slate-950 border-b border-amber-500/40 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2 text-amber-400 font-semibold">
+        <i data-lucide="shield-check" class="w-4 h-4"></i>
+        <span data-i18n="adminActive">وضع الإدارة نشط (مخفي عن الزوار)</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="openDashBtn" type="button" class="gold-btn px-3.5 py-1.5 rounded-lg text-xs inline-flex items-center gap-1.5">
+          <i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i>
+          <span data-i18n="openDashBtn">فتح لوحة التحكم</span>
+        </button>
+        <button id="exitAdminBtn" type="button" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs" data-i18n="adminExit">خروج</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 surface-card border-x-0 border-t-0">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full border-2 gold-border gold-soft gold-text flex items-center justify-center font-serif font-bold text-base">A</span>
+        <div class="leading-tight">
+          <div class="font-bold text-sm sm:text-base tracking-tight" data-i18n="brandName">أحمد عطا الله</div>
+          <div class="text-[11px] text-slate-400 hidden sm:block" data-i18n="brandRole">مصمم ومبرمج مواقع ويب</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-400">
+        <a href="#services" class="hover:text-amber-400 transition-colors" data-i18n="navServices">الخدمات</a>
+        <a href="#work" class="hover:text-amber-400 transition-colors" data-i18n="navWork">معرض الأعمال</a>
+        <a href="#process" class="hover:text-amber-400 transition-colors" data-i18n="navProcess">آلية العمل</a>
+        <a href="#about" class="hover:text-amber-400 transition-colors" data-i18n="navAbout">من أنا</a>
+        <a href="#contact" class="hover:text-amber-400 transition-colors" data-i18n="navContact">تواصل معي</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="langBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold surface-card">English</button>
+        <button id="themeBtn" type="button" aria-label="Toggle theme" class="p-2 rounded-xl surface-card">
+          <i id="themeIcon" data-lucide="sun" class="w-4 h-4 gold-text"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full gold-soft border gold-border text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="gold-text" data-i18n="heroStatus">متاح لاستلام مشاريع مواقع جديدة</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-bold leading-tight tracking-tight">
+            <span data-i18n="heroTitle1">أبني مواقع ويب</span>
+            <span class="gold-text" data-i18n="heroTitle2">سريعة، فخمة، ومصممة للنتائج</span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-2xl" data-i18n="heroDesc">
+            أنا أحمد عطا الله، مصمم ومبرمج مواقع ويب. أساعد الشركات ورواد الأعمال على تحويل أفكارهم إلى مواقع متكاملة تجمع بين التصميم الأنيق، سرعة الأداء، والتجربة السلسة على الموبايل والكمبيوتر.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#contact" class="gold-btn px-6 py-3 rounded-xl text-sm inline-flex items-center gap-2">
+              <span data-i18n="heroCta1">ابدأ مشروعك الآن</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </a>
+            <a id="heroWaLink" href="https://wa.me/201158454153" target="_blank" rel="noopener noreferrer" class="wa-btn px-5 py-3 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span data-i18n="heroCta2">تواصل عبر واتساب</span>
+            </a>
+            <a href="#work" class="px-5 py-3 rounded-xl text-sm font-medium surface-card inline-flex items-center gap-2">
+              <span data-i18n="heroCta3">تصفح الأعمال</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+            <div class="surface-card rounded-xl p-3 text-center">
+              <div class="text-xs font-semibold gold-text mb-0.5" data-i18n="feat1">متجاوب 100%</div>
+              <div class="text-[11px] text-slate-400" data-i18n="feat1Sub">موبايل وكمبيوتر</div>
+            </div>
+            <div class="surface-card rounded-xl p-3 text-center">
+              <div class="text-xs font-semibold gold-text mb-0.5" data-i18n="feat2">أداء فائق</div>
+              <div class="text-[11px] text-slate-400" data-i18n="feat2Sub">تحميل فوري</div>
+            </div>
+            <div class="surface-card rounded-xl p-3 text-center">
+              <div class="text-xs font-semibold gold-text mb-0.5" data-i18n="feat3">مهيأ لـ SEO</div>
+              <div class="text-[11px] text-slate-400" data-i18n="feat3Sub">لمحركات البحث</div>
+            </div>
+            <div class="surface-card rounded-xl p-3 text-center">
+              <div class="text-xs font-semibold gold-text mb-0.5" data-i18n="feat4">ثنائي اللغة</div>
+              <div class="text-[11px] text-slate-400" data-i18n="feat4Sub">عربي وإنجليزي</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Studio Card (NO Phone Number Exposed) -->
+        <div class="lg:col-span-5">
+          <div class="surface-card rounded-3xl p-6 sm:p-8 border gold-border relative overflow-hidden">
+            <div class="flex items-center justify-between gap-3 mb-6">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl p-0.5 border-2 gold-border shrink-0 overflow-hidden bg-slate-900 shadow-lg">
+                  <img src="preview.jpg" alt="Ahmed Atallah" class="w-full h-full object-cover object-top rounded-[13px]" />
+                </div>
+                <div class="min-w-0">
+                  <div class="font-bold text-base sm:text-lg truncate" data-i18n="cardName">أحمد عطا الله</div>
+                  <div class="text-xs text-slate-400 truncate" data-i18n="cardTitle">مصمم ومبرمج مواقع ويب</div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg gold-soft gold-text text-[11px] font-mono shrink-0">EG / Remote</span>
+            </div>
+
+            <div class="space-y-3 text-xs border-y border-slate-700/40 py-5 mb-5">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400" data-i18n="statStackLabel">التخصص الأساسي</span>
+                <span class="font-semibold">UI/UX &amp; Full-Stack Web</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400" data-i18n="statLangLabel">اللغات المدعومة</span>
+                <span class="font-semibold" data-i18n="statLangVal">العربية (RTL) &amp; English (LTR)</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400" data-i18n="statWaLabel">التواصل الفوري</span>
+                <a id="cardWaLink" href="https://wa.me/201158454153" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-400 hover:underline" data-i18n="statWaVal">محادثة واتساب مباشرة ↗</a>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-slate-400 shrink-0" data-i18n="statEmailLabel">البريد الإلكتروني</span>
+                <span id="cardEmailDisplay" dir="ltr" class="font-mono truncate">ahmed.atallah.ib@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-900/60 border border-slate-700/50 text-[11px] font-mono">HTML5</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-900/60 border border-slate-700/50 text-[11px] font-mono">CSS3 / Tailwind</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-900/60 border border-slate-700/50 text-[11px] font-mono">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-900/60 border border-slate-700/50 text-[11px] font-mono">Python / Flask</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-900/60 border border-slate-700/50 text-[11px] font-mono">SEO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-divider max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="mb-10">
+        <div class="text-xs font-semibold uppercase tracking-widest gold-text mb-2" data-i18n="servKicker">الخدمات</div>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold mb-2" data-i18n="servTitle">ما الذي أبنيه لك؟</h2>
+        <p class="text-sm text-slate-400 max-w-xl" data-i18n="servSub">حلول ويب مصممة بعناية لتناسب طبيعة عملك وتترك انطباعاً احترافياً من اللحظة الأولى.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="surface-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl gold-soft gold-text flex items-center justify-center mb-4">
+              <i data-lucide="building-2" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg mb-2" data-i18n="s1Title">مواقع الشركات والأعمال</h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-5" data-i18n="s1Desc">مواقع متعددة الأقسام تعكس هوية شركتك باحترافية وتسهّل على العملاء التواصل وطلب خدماتك.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-400">
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">Multi-section</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">WhatsApp Forms</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">SEO Markup</span>
+          </div>
+        </div>
+
+        <div class="surface-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl gold-soft gold-text flex items-center justify-center mb-4">
+              <i data-lucide="rocket" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg mb-2" data-i18n="s2Title">صفحات الهبوط (Landing Pages)</h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-5" data-i18n="s2Desc">صفحات مركّزة برسالة واضحة وسرعة تحميل عالية مصممة لتحويل الزوار إلى عملاء فعليين.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-400">
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">High Conversion</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">Fast Load</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">Clear CTA</span>
+          </div>
+        </div>
+
+        <div class="surface-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl gold-soft gold-text flex items-center justify-center mb-4">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg mb-2" data-i18n="s3Title">معارض الأعمال والتطبيقات</h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-5" data-i18n="s3Desc">مواقع شخصية وتطبيقات ويب تفاعلية تبرز مهاراتك وأعمالك بأحدث معايير الواجهات.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-400">
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">Dark &amp; Light</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">Interactive UI</span>
+            <span class="px-2.5 py-1 rounded-lg gold-soft gold-text">AR / EN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Admin controls hidden unless Admin Mode is active) -->
+    <section id="work" class="section-divider max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-widest gold-text mb-2" data-i18n="workKicker">معرض الأعمال</div>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold mb-2" data-i18n="workTitle">مشاريع ومواقع مختارة</h2>
+          <p class="text-sm text-slate-400 max-w-2xl" data-i18n="workSub">نماذج مختارة من مواقع وتطبيقات مصممة بعناية لتناسب مختلف الأنشطة التجارية.</p>
+        </div>
+
+        <!-- Admin-only Toolbar -->
+        <div id="adminToolbar" class="hidden flex-wrap items-center gap-2">
+          <button id="addProjBtn" type="button" class="gold-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm inline-flex items-center gap-2">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+            <span data-i18n="addBtn">إضافة مشروع جديد</span>
+          </button>
+          <button id="exportBtn" type="button" class="px-3.5 py-2.5 rounded-xl text-xs font-medium surface-card inline-flex items-center gap-1.5">
+            <i data-lucide="download" class="w-3.5 h-3.5 gold-text"></i>
+            <span data-i18n="exportBtn">تصدير</span>
+          </button>
+          <label class="px-3.5 py-2.5 rounded-xl text-xs font-medium surface-card inline-flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="upload" class="w-3.5 h-3.5 gold-text"></i>
+            <span data-i18n="importBtn">استيراد</span>
+            <input id="importInput" type="file" accept=".json,application/json" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Filter & Search -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-8">
+        <div class="flex flex-wrap gap-2" id="catFilters">
+          <button type="button" data-cat="all" class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold gold-btn" data-i18n="catAll">الكل</button>
+          <button type="button" data-cat="Restaurant" class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold surface-card" data-i18n="catRest">مطاعم وأنظمة طلب</button>
+          <button type="button" data-cat="Corporate" class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold surface-card" data-i18n="catCorp">شركات وعقارات</button>
+          <button type="button" data-cat="Lifestyle" class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold surface-card" data-i18n="catLife">أسلوب حياة ورياضة</button>
+          <button type="button" data-cat="Custom" class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold surface-card" data-i18n="catCustom">مشاريع مضافة</button>
+        </div>
+
+        <div class="relative sm:w-60">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute top-1/2 -translate-y-1/2 start-3 pointer-events-none"></i>
+          <input id="searchInput" type="text" placeholder="ابحث في المشاريع..." data-i18n-placeholder="phSearch" class="w-full ps-9 pe-3 py-2 rounded-xl surface-card text-xs outline-none focus:border-amber-400" />
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- 4-Step Process -->
+    <section id="process" class="section-divider max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="mb-10">
+        <div class="text-xs font-semibold uppercase tracking-widest gold-text mb-2" data-i18n="procKicker">آلية العمل</div>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold" data-i18n="procTitle">كيف يكتمل مشروعك؟</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="surface-card rounded-2xl p-6">
+          <div class="font-serif text-3xl font-bold gold-text mb-3">01</div>
+          <h3 class="font-bold text-base mb-1.5" data-i18n="p1Title">فهم المتطلبات</h3>
+          <p class="text-xs text-slate-400 leading-relaxed" data-i18n="p1Desc">نحدد أهداف الموقع، الجمهور المستهدف، والمميزات المطلوبة بدقة قبل البداية.</p>
+        </div>
+        <div class="surface-card rounded-2xl p-6">
+          <div class="font-serif text-3xl font-bold gold-text mb-3">02</div>
+          <h3 class="font-bold text-base mb-1.5" data-i18n="p2Title">التصميم والهوية</h3>
+          <p class="text-xs text-slate-400 leading-relaxed" data-i18n="p2Desc">بناء واجهة مستخدم مريحة للعين ومتناسقة مع هويتك البصرية.</p>
+        </div>
+        <div class="surface-card rounded-2xl p-6">
+          <div class="font-serif text-3xl font-bold gold-text mb-3">03</div>
+          <h3 class="font-bold text-base mb-1.5" data-i18n="p3Title">البرمجة والتطوير</h3>
+          <p class="text-xs text-slate-400 leading-relaxed" data-i18n="p3Desc">كتابة كود نظيف سريع الاستجابة مع تجربة تفاعلية سلسة على كل الشاشات.</p>
+        </div>
+        <div class="surface-card rounded-2xl p-6">
+          <div class="font-serif text-3xl font-bold gold-text mb-3">04</div>
+          <h3 class="font-bold text-base mb-1.5" data-i18n="p4Title">الاختبار والإطلاق</h3>
+          <p class="text-xs text-slate-400 leading-relaxed" data-i18n="p4Desc">مراجعة الأداء وSEO والتوافق مع المتصفحات ثم تسليم المشروع جاهزاً للعمل.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-divider max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="surface-card rounded-3xl p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="text-xs font-semibold uppercase tracking-widest gold-text" data-i18n="aboutKicker">من أنا</div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold" data-i18n="aboutTitle">أحمد عطا الله — شغف بالتفاصيل وجودة الكود</h2>
+          <p class="text-sm text-slate-400 leading-relaxed" data-i18n="aboutDesc">
+            مصمم ومبرمج مواقع ويب أعمل عن بُعد مع العملاء باللغتين العربية والإنجليزية. أؤمن بأن الموقع الناجح هو الذي يجمع بين البساطة البصرية، وضوح الرسالة، والسرعة الحقيقية في التنفيذ دون تعقيد.
+          </p>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-3">
+          <div class="p-4 rounded-2xl gold-soft border gold-border">
+            <div class="text-xs text-slate-400 mb-1" data-i18n="aboutBadge1">التزام كامل بالمواعيد</div>
+            <div class="font-bold text-sm gold-text" data-i18n="aboutBadge1Sub">تواصل مستمر وتحديثات دورية</div>
+          </div>
+          <div class="p-4 rounded-2xl gold-soft border gold-border">
+            <div class="text-xs text-slate-400 mb-1" data-i18n="aboutBadge2">كود قابل للتطوير</div>
+            <div class="font-bold text-sm gold-text" data-i18n="aboutBadge2Sub">بنية نظيفة ومعايير حديثة</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Smart WhatsApp Builder (Phone number hidden from public display) -->
+    <section id="contact" class="section-divider max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="surface-card rounded-3xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 space-y-5">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest gold-text mb-2" data-i18n="contactKicker">تواصل مباشر</div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-2" data-i18n="contactTitle">جاهز نبدأ مشروعك؟</h2>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="contactSub">اكتب تفاصيل مشروعك هنا واضغط إرسال، وهيتفتح لك واتساب مباشرة برسالة منظمة وجاهزة.</p>
+          </div>
+
+          <div class="space-y-3">
+            <a id="contactWaCard" href="https://wa.me/201158454153" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-900/40 border border-slate-700/40 hover:border-emerald-500/50 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                </span>
+                <div>
+                  <div class="text-[11px] text-slate-400" data-i18n="waLabel">واتساب مباشر</div>
+                  <div class="text-xs sm:text-sm font-semibold text-emerald-400" data-i18n="waCardAction">ابدأ محادثة فورية ↗</div>
+                </div>
+              </div>
+              <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+            </a>
+
+            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-900/40 border border-slate-700/40">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-9 h-9 rounded-xl gold-soft gold-text flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </span>
+                <div class="min-w-0">
+                  <div class="text-[11px] text-slate-400" data-i18n="emailLabel">البريد الإلكتروني</div>
+                  <div id="contactEmailDisplay" dir="ltr" class="font-mono text-xs truncate font-semibold">ahmed.atallah.ib@gmail.com</div>
+                </div>
+              </div>
+              <button id="copyEmailBtn" type="button" class="text-xs gold-text hover:underline shrink-0" data-i18n="copyBtn">نسخ</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="waForm" class="lg:col-span-7 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="cName" type="text" required placeholder="اسمك" data-i18n-placeholder="phName" class="px-3.5 py-2.5 rounded-xl bg-slate-950/50 border border-slate-700/60 text-sm outline-none focus:border-amber-400" />
+            <select id="cType" class="px-3.5 py-2.5 rounded-xl bg-slate-950/50 border border-slate-700/60 text-sm outline-none focus:border-amber-400">
+              <option value="موقع شركة / أعمال">موقع شركة / أعمال</option>
+              <option value="صفحة هبوط (Landing Page)">صفحة هبوط (Landing Page)</option>
+              <option value="متجر إلكتروني">متجر إلكتروني</option>
+              <option value="بورتفوليو شخصي">بورتفوليو شخصي</option>
+            </select>
+          </div>
+          <textarea id="cMsg" rows="4" required placeholder="احكيلي عن مشروعك..." data-i18n-placeholder="phMsg" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/50 border border-slate-700/60 text-sm outline-none focus:border-amber-400"></textarea>
+
+          <div class="flex flex-wrap gap-3">
+            <button type="submit" class="wa-btn px-6 py-3 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span data-i18n="waSendBtn">إرسال عبر واتساب</span>
+            </button>
+            <a id="contactMailtoBtn" href="mailto:ahmed.atallah.ib@gmail.com" class="px-5 py-3 rounded-xl text-sm font-medium surface-card inline-flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 gold-text"></i>
+              <span data-i18n="emailSendBtn">إرسال بالإيميل</span>
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 section-divider py-7 text-center text-xs text-slate-400">
+    <span id="footerTrigger" class="cursor-default select-none" data-i18n="footerText">© 2026 أحمد عطا الله (Ahmed Atallah). جميع الحقوق محفوظة.</span>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floatWaBtn" href="https://wa.me/201158454153" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="wa-btn fixed bottom-5 start-5 z-40 p-3.5 rounded-full flex items-center justify-center">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+  </a>
+
+  <!-- Add / Edit Project Modal -->
+  <div id="projModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="surface-card w-full max-w-lg rounded-3xl p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h3 id="modalTitle" class="font-bold text-lg" data-i18n="modalAdd">إضافة مشروع جديد</h3>
+        <button id="closeModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="projForm" class="space-y-3.5">
+        <input id="pId" type="hidden" />
+        <div>
+          <label class="block text-xs text-slate-400 mb-1" data-i18n="fTitle">اسم المشروع *</label>
+          <input id="pTitle" type="text" required class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-sm outline-none focus:border-amber-400" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1" data-i18n="fCat">التصنيف</label>
+            <select id="pCat" class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-sm outline-none focus:border-amber-400">
+              <option value="Custom">Custom</option>
+              <option value="Restaurant">Restaurant</option>
+              <option value="Corporate">Corporate</option>
+              <option value="Lifestyle">Lifestyle</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1" data-i18n="fUrl">رابط المشروع *</label>
+            <input id="pUrl" type="url" required dir="ltr" placeholder="https://..." class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-sm font-mono outline-none focus:border-amber-400" />
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <label class="text-xs text-slate-400" data-i18n="fImg">صورة المشروع (رفع من جهازك أو رابط)</label>
+            <label class="px-2.5 py-1 rounded-lg gold-soft gold-text text-[11px] font-semibold cursor-pointer hover:brightness-110">
+              <span data-i18n="uploadImgBtn">رفع صورة</span>
+              <input id="pImgFile" type="file" accept="image/*" class="hidden" />
+            </label>
+          </div>
+          <input id="pImg" type="text" dir="ltr" placeholder="https://.../screenshot.png" class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-xs font-mono outline-none focus:border-amber-400" />
+          <div id="pImgPreviewWrap" class="hidden rounded-xl overflow-hidden border border-slate-700/60 h-28 bg-slate-950 relative">
+            <img id="pImgPreview" src="" alt="Preview" class="w-full h-full object-cover" />
+            <button id="clearImgBtn" type="button" class="absolute top-2 end-2 px-2 py-0.5 rounded bg-rose-600 text-white text-[10px]">حذف الصورة</button>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1" data-i18n="fTags">التقنيات (مفصولة بفاصلة)</label>
+          <input id="pTags" type="text" dir="ltr" placeholder="HTML, CSS, JavaScript, React" class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-sm font-mono outline-none focus:border-amber-400" />
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1" data-i18n="fDesc">وصف المشروع</label>
+          <textarea id="pDesc" rows="3" class="w-full px-3.5 py-2 rounded-xl bg-slate-950/60 border border-slate-700/60 text-sm outline-none focus:border-amber-400"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="cancelModalBtn" type="button" class="px-4 py-2 rounded-xl text-xs surface-card" data-i18n="cancelBtn">إلغاء</button>
+          <button type="submit" class="gold-btn px-5 py-2 rounded-xl text-xs" data-i18n="saveBtn">حفظ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Professional Admin Dashboard Modal -->
+  <div id="adminDashModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-3 sm:p-5">
+    <div class="surface-card w-full max-w-3xl rounded-3xl shadow-2xl border gold-border overflow-hidden flex flex-col max-h-[90vh]">
+      <!-- Dashboard Header -->
+      <div class="px-6 py-4 bg-slate-950/80 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl gold-soft border gold-border gold-text flex items-center justify-center">
+            <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+          </span>
+          <div>
+            <h3 class="font-bold text-base" data-i18n="dashTitle">لوحة تحكم الموقع</h3>
+            <p class="text-[11px] text-slate-400" data-i18n="dashSub">إدارة المشاريع، بيانات التواصل، وتحديث نسخة النشر</p>
+          </div>
+        </div>
+        <button id="closeDashBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Dashboard Tabs -->
+      <div class="px-6 pt-3 pb-2 border-b border-slate-800/70 flex flex-wrap gap-2 bg-slate-950/40">
+        <button type="button" data-dtab="projects" class="dtab-btn px-4 py-2 rounded-xl text-xs font-semibold gold-btn" data-i18n="dtabProjects">المشاريع</button>
+        <button type="button" data-dtab="contact" class="dtab-btn px-4 py-2 rounded-xl text-xs font-semibold surface-card" data-i18n="dtabContact">التواصل والأمان</button>
+        <button type="button" data-dtab="publish" class="dtab-btn px-4 py-2 rounded-xl text-xs font-semibold surface-card" data-i18n="dtabPublish">تحديث ونشر الموقع</button>
+      </div>
+
+      <!-- Dashboard Body -->
+      <div class="p-6 overflow-y-auto space-y-5 flex-1">
+        <!-- Tab 1: Projects -->
+        <div id="dpanel-projects" class="dpanel space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="text-xs text-slate-400">
+              <span data-i18n="totalProjectsLabel">إجمالي المشاريع:</span>
+              <strong id="dashProjCount" class="gold-text font-mono">0</strong>
+            </div>
+            <button id="dashAddProjBtn" type="button" class="gold-btn px-4 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+              <span data-i18n="addBtn">إضافة مشروع جديد</span>
+            </button>
+          </div>
+          <div id="dashProjectsList" class="space-y-2.5"></div>
+        </div>
+
+        <!-- Tab 2: Contact & Security -->
+        <form id="adminSettingsForm" class="dpanel hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-slate-400 mb-1" data-i18n="dashWaLabel">رقم الواتساب (بكود الدولة بدون +)</label>
+              <input id="adminWaInput" type="text" dir="ltr" required placeholder="201158454153" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-slate-700/70 text-sm font-mono outline-none focus:border-amber-400" />
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1" data-i18n="dashEmailLabel">البريد الإلكتروني</label>
+              <input id="adminEmailInput" type="email" dir="ltr" required placeholder="ahmed.atallah.ib@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-slate-700/70 text-sm font-mono outline-none focus:border-amber-400" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1" data-i18n="dashPinLabel">الرمز السري لدخول لوحة التحكم (PIN)</label>
+            <input id="adminPinInput" type="password" dir="ltr" placeholder="2026" class="w-full sm:w-56 px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-slate-700/70 text-sm font-mono outline-none focus:border-amber-400" />
+          </div>
+          <div class="pt-2">
+            <button type="submit" class="gold-btn px-5 py-2.5 rounded-xl text-xs" data-i18n="adminSaveContact">حفظ بيانات التواصل</button>
+          </div>
+        </form>
+
+        <!-- Tab 3: Publish & Export -->
+        <div id="dpanel-publish" class="dpanel hidden space-y-4">
+          <div class="p-4 rounded-2xl gold-soft border gold-border space-y-2">
+            <h4 class="font-bold text-sm gold-text" data-i18n="publishCardTitle">تحديث الموقع للجميع على GitHub Pages</h4>
+            <p class="text-xs text-slate-300 leading-relaxed" data-i18n="publishCardDesc">بعد ما تضيف مشاريعك أو ترفع صورها أو تغيّر رقم الواتساب والإيميل، اضغط الزر بالأسفل لتحميل ملف index.html جديد ومحدّث بكل تعديلاتك، وارفعه على GitHub عشان يظهر لكل الزوار فوراً.</p>
+            <div class="pt-2 flex flex-wrap gap-2">
+              <button id="downloadUpdatedHtmlBtn" type="button" class="gold-btn px-5 py-2.5 rounded-xl text-xs inline-flex items-center gap-2">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                <span data-i18n="downloadHtmlBtn">تحميل index.html محدّث للنشر</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-950/50 border border-slate-800 space-y-2">
+            <div class="text-xs font-semibold text-slate-300" data-i18n="backupTitle">نسخ احتياطي للبيانات (JSON)</div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button id="dashExportJsonBtn" type="button" class="px-4 py-2 rounded-xl text-xs surface-card inline-flex items-center gap-1.5">
+                <i data-lucide="download" class="w-3.5 h-3.5 gold-text"></i>
+                <span data-i18n="exportBtn">تصدير</span>
+              </button>
+              <label class="px-4 py-2 rounded-xl text-xs surface-card inline-flex items-center gap-1.5 cursor-pointer">
+                <i data-lucide="upload" class="w-3.5 h-3.5 gold-text"></i>
+                <span data-i18n="importBtn">استيراد</span>
+                <input id="dashImportJsonInput" type="file" accept=".json,application/json" class="hidden" />
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Passcode Modal -->
+  <div id="pinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="surface-card w-full max-w-sm rounded-3xl p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-bold text-base gold-text" data-i18n="pinTitle">دخول لوحة التحكم</h3>
+        <button id="closePinBtn" type="button" class="p-1 rounded-lg text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p id="pinDescEl" class="text-xs text-slate-400 mb-4" data-i18n="pinDesc">أدخل الرمز السري للوصول إلى إعدادات الموقع ومعرض الأعمال.</p>
+      <form id="pinForm" class="space-y-3">
+        <input id="adminLoginEmail" type="email" dir="ltr" placeholder="admin@email.com" class="hidden w-full px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-slate-700/60 text-sm font-mono outline-none focus:border-amber-400" />
+        <input id="pinInput" type="password" required dir="ltr" placeholder="••••" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-slate-700/60 text-sm font-mono text-center tracking-widest outline-none focus:border-amber-400" />
+        <div class="flex justify-end gap-2">
+          <button id="cancelPinBtn" type="button" class="px-4 py-2 rounded-xl text-xs surface-card" data-i18n="cancelBtn">إلغاء</button>
+          <button type="submit" class="gold-btn px-5 py-2 rounded-xl text-xs" data-i18n="pinUnlock">دخول</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 end-5 z-50 hidden px-4 py-3 rounded-xl surface-card border gold-border text-xs sm:text-sm font-medium shadow-xl"></div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
