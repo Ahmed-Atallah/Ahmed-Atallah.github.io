@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ALTOMOOH case study: a focus app that builds a house | Ahmed Atallah</title>
+<meta name="description" content="A case study of ALTOMOOH, a free, installable focus app in Arabic and English where every 5 minutes of focus lays a brick in a 3D house. Built by Ahmed Atallah.">
+<meta name="theme-color" content="#eeeadf">
+<link rel="alternate" hreflang="en" href="https://ahmed-atallah.github.io/altomooh/">
+<link rel="alternate" hreflang="ar" href="https://ahmed-atallah.github.io/ar/altomooh/">
+<link rel="alternate" hreflang="x-default" href="https://ahmed-atallah.github.io/altomooh/">
+<link rel="canonical" href="https://ahmed-atallah.github.io/altomooh/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://ahmed-atallah.github.io/altomooh/"><meta property="og:title" content="ALTOMOOH case study: a focus app that builds a house | Ahmed Atallah"><meta property="og:description" content="A case study of ALTOMOOH, a free, installable focus app in Arabic and English where every 5 minutes of focus lays a brick in a 3D house. Built by Ahmed Atallah.">
+<meta property="og:image" content="https://ahmed-atallah.github.io/altomooh-og.jpg"><meta property="og:image:alt" content="ALTOMOOH app on three phone screens"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><style>
+/* Atelier identity: bone paper, forest ink, one bronze. Classical serif, tracked small caps, hairlines, a matted portrait. */
+:root{--bg:#eeeadf;--bg-2:#f7f4ec;--fg:#101612;--muted:#555b52;--line:rgba(16,22,18,.18);--accent:#77592f;--accent-ink:#fff;--ok:#2f6b4a;
+--font-display:'Cardo','Times New Roman',Georgia,serif;--font-body:'Hanken Grotesk','Segoe UI',system-ui,sans-serif;--font-ar-display:'Amiri','Cairo',Tahoma,serif;--font-ar:'Cairo','Segoe UI',Tahoma,sans-serif;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0d1210;--bg-2:#141b17;--fg:#ece7dc;--muted:#9ca396;--line:rgba(236,231,220,.18);--accent:#c49a62;--accent-ink:#0d1210;--ok:#7fcfa0;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.7;padding-inline:clamp(18px,5vw,72px);padding-block:0;overflow-x:hidden}
+html[lang="ar"] body{font-family:var(--font-ar);line-height:1.9}
+.wrap{max-width:1160px;margin-inline:auto}a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.012em;line-height:1.05}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:var(--font-ar-display);font-weight:700;letter-spacing:0;line-height:1.35}
+p{margin:0}
+.cap,nav.links,.pill,.facts,.badge,label,footer,.avail,.stack span,.row li,.proj li,.tag span{font-family:var(--font-body);font-weight:600;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+html[lang="ar"] :is(nav.links,.pill,.facts,.badge,label,footer,.avail,.stack span,.row li,.proj li,.tag span){font-family:var(--font-ar);letter-spacing:0;text-transform:none;font-size:.88rem;font-weight:600}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);margin-inline:calc(-1*clamp(18px,5vw,72px));padding-inline:clamp(18px,5vw,72px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--font-display);font-weight:700;font-size:1.3rem;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:12px}
+html[lang="ar"] .brand{font-family:var(--font-ar-display);font-size:1.45rem}
+.brand i{width:34px;height:34px;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font:italic 400 1rem var(--font-display);letter-spacing:0}
+nav.links{display:flex;gap:28px}nav.links a{text-decoration:none;padding-block:4px;border-bottom:1px solid transparent}nav.links a:hover{border-color:var(--accent);color:var(--accent)}
+.tools{display:flex;gap:18px;align-items:center}
+.pill,a.pill{background:none;color:var(--fg);border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:4px 0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;line-height:1.2}
+.pill:hover{color:var(--accent);border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;font:600 .74rem var(--font-body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:var(--fg);color:var(--bg);border:1px solid var(--fg);border-radius:0;padding:18px 28px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+html[lang="ar"] .btn{font-family:var(--font-ar);letter-spacing:0;text-transform:none;font-size:.95rem}
+.btn::after{content:"\2192";font-size:1rem;letter-spacing:0}html[dir="rtl"] .btn::after{content:"\2190"}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--fg)}.btn.ghost:hover{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+@media (max-width:760px){nav.links{display:none}}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(40px,7vw,104px);align-items:center;padding-block:clamp(44px,8vw,112px)}.hero>*{min-width:0}
+.avail{display:inline-flex;align-items:center;gap:12px;color:var(--muted)}.avail b{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);margin-block:26px 28px;line-height:1.02}
+html[lang="ar"] .hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.3}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:30em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted)}
+.facts span::before{content:"";display:inline-block;width:18px;height:1px;background:var(--accent);margin-inline-end:12px;vertical-align:middle}
+.portrait{justify-self:center;width:min(100%,390px)}
+.arch{aspect-ratio:4/5;padding:12px;background:var(--bg-2);border:1px solid var(--line)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.tag{margin-top:20px;font-size:.9rem;line-height:1.5}.tag strong{display:block;font:700 1.25rem var(--font-display);color:var(--fg);letter-spacing:.01em}
+html[lang="ar"] .tag strong{font-family:var(--font-ar-display);font-size:1.4rem}.tag span{color:var(--muted)}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.portrait{order:-1;width:min(76%,330px)}}
+section{padding-block:clamp(56px,9vw,120px);border-top:1px solid var(--line)}
+section::before{content:"";display:block;width:40px;height:1px;background:var(--accent);margin-bottom:clamp(26px,4vw,46px)}
+.sec-head{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px 60px;margin-bottom:48px}.sec-head>*{min-width:0}
+.sec-head h2,.about h2{font-size:clamp(2.2rem,5vw,3.8rem)}html[lang="ar"] :is(.sec-head h2,.about h2){font-size:clamp(2rem,4.6vw,3.2rem)}
+.sec-head p{color:var(--muted);max-width:36em}@media (max-width:760px){.sec-head{grid-template-columns:1fr}}
+.row{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px 60px;padding-block:30px;border-top:1px solid var(--line)}.row:last-child{border-bottom:1px solid var(--line)}.row>*{min-width:0}
+.row h3{font-size:clamp(1.7rem,2.8vw,2.3rem)}html[lang="ar"] .row h3{font-size:1.6rem}.row p{color:var(--muted)}
+.row ul,.proj ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap}
+.row li,.proj li{color:var(--fg)}.row li+li::before,.proj li+li::before{content:"\00b7";margin-inline:12px;color:var(--accent);font-weight:700}
+@media (max-width:760px){.row{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding-top:18px;min-width:0}
+.step::before{counter-increment:s;content:counter(s,upper-roman);font:italic 400 2.4rem var(--font-display);color:var(--accent);display:block;line-height:1;margin-bottom:16px}
+.step h3{font-size:1.5rem;margin-bottom:8px}html[lang="ar"] .step h3{font-size:1.35rem}.step p{color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:34px 32px}}@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.stack{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0}.stack span{color:var(--fg)}.stack span+span::before{content:"\00b7";margin-inline:14px;color:var(--accent);font-weight:700}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 44px}.promise div{min-width:0;border-top:1px solid var(--line);padding-top:18px}
+.promise h3{font-size:1.55rem;margin-bottom:8px}html[lang="ar"] .promise h3{font-size:1.35rem}.promise p{color:var(--muted);font-size:.97rem}
+@media (max-width:820px){.promise{grid-template-columns:1fr}}
+#work{counter-reset:p}
+.proj{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,56px);align-items:center;padding-top:clamp(30px,5vw,56px);border-top:1px solid var(--line)}
+.proj+.proj{margin-top:clamp(30px,5vw,56px)}.proj>*{min-width:0}
+.thumb{aspect-ratio:16/10;border:1px solid var(--line);overflow:hidden;background:#0b0c10}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.proj h3{font-size:clamp(2.1rem,3.8vw,3.1rem);margin-bottom:14px}
+.proj h3::before{counter-increment:p;content:counter(p,upper-roman);display:block;font:italic 400 1.15rem var(--font-display);color:var(--accent);margin-bottom:8px}
+.proj p{color:var(--muted);max-width:32em}.proj ul{margin:18px 0 24px}
+.badge{display:inline-flex;align-items:center;gap:10px;color:var(--muted);margin-bottom:14px}.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--muted)}
+.badge.live{color:var(--accent)}.badge.live::before{background:var(--accent)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}@media (max-width:760px){.proj{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px 60px}.about>*{min-width:0}
+.about p{color:var(--muted);max-width:38em;font-size:1.08rem}.about p+p{margin-top:16px}@media (max-width:760px){.about{grid-template-columns:1fr}}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px)}.contact>*{min-width:0}
+.contact h2{font-size:clamp(2.4rem,5.6vw,4.4rem);margin-bottom:20px}html[lang="ar"] .contact h2{font-size:clamp(2.1rem,4.8vw,3.4rem)}
+.contact .sub{color:var(--muted);max-width:30em}.chan{margin-top:32px;display:grid;gap:12px}
+form.brief{border:1px solid var(--line);background:var(--bg-2);padding:clamp(22px,3vw,38px);display:grid;gap:22px}
+label{display:grid;gap:6px;color:var(--muted)}
+input,select,textarea{font:400 1rem var(--font-body);letter-spacing:0;text-transform:none;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:10px 0;width:100%;min-width:0}
+html[lang="ar"] :is(input,select,textarea){font-family:var(--font-ar)}
+textarea{min-height:120px;resize:vertical;border:1px solid var(--fg);padding:12px}select{appearance:auto}option{color:#101612;background:#f7f4ec}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media (max-width:560px){.two{grid-template-columns:1fr}}
+.note{font-size:.84rem;color:var(--muted)}@media (max-width:860px){.contact{grid-template-columns:1fr}}
+.fab{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;background:var(--fg);color:var(--bg);border:1px solid var(--fg);font:600 .72rem var(--font-body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 20px}
+html[lang="ar"] .fab{font-family:var(--font-ar);letter-spacing:0;text-transform:none;font-size:.9rem}
+.fab:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-area-inset-bottom,0px));color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+.case-hero{padding-block:clamp(44px,8vw,104px)}.case-hero h1{font-size:clamp(3.2rem,10vw,7.4rem);margin-block:22px 24px}html[lang="ar"] .case-hero h1{font-size:clamp(3rem,9vw,6rem);line-height:1.2}
+.cap{color:var(--accent)}.case-hero .lead{font-size:1.2rem;color:var(--muted);max-width:32em}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);margin:48px 0 0;border-top:1px solid var(--line)}.meta div{padding:18px 20px 18px 0;border-bottom:1px solid var(--line);min-width:0}
+.meta dt{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted)}html[lang="ar"] .meta dt{letter-spacing:0;text-transform:none;font-size:.88rem}.meta dd{margin:6px 0 0}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:52px}.nums b{display:block;font:400 clamp(2.6rem,5.4vw,4rem) var(--font-display);color:var(--accent);line-height:1}.nums span{display:block;margin-top:10px;color:var(--muted);font-size:.95rem}
+.steps.three{grid-template-columns:repeat(3,1fr)}.promise.six{row-gap:44px}
+.shots{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.shots figure{margin:0;min-width:0}.shots img{width:100%;aspect-ratio:720/1504;object-fit:cover;border:1px solid var(--line);display:block;background:#0b0c10}
+.shots figcaption{margin-top:10px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}html[lang="ar"] .shots figcaption{letter-spacing:0;text-transform:none;font-size:.85rem}
+.back{font-size:.7rem}.fine{margin-top:22px;color:var(--muted);font-size:.9rem;max-width:40em}
+@media (max-width:900px){.shots{grid-template-columns:repeat(3,1fr)}.meta{grid-template-columns:1fr 1fr}.nums{grid-template-columns:1fr 1fr}.steps.three{grid-template-columns:1fr}}
+@media (max-width:520px){.shots{grid-template-columns:repeat(2,1fr)}.meta{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ALTOMOOH","url":"https://altomooh.pages.dev/app/","description":"A case study of ALTOMOOH, a free, installable focus app in Arabic and English where every 5 minutes of focus lays a brick in a 3D house. Built by Ahmed Atallah.","inLanguage":["ar","en"],"isAccessibleForFree":true,"author":{"@type":"Person","name":"Ahmed Atallah","url":"https://ahmed-atallah.github.io/"}}</script>
+</head>
+<body id="top">
+<header class="top"><div class="wrap">
+<a class="brand" href="../"><i>AA</i><span>Ahmed Atallah</span></a>
+<nav class="links" aria-label="Main"><a class="back" href="../#work">← All work</a></nav>
+<div class="tools"><button class="pill" id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button><a class="pill" id="lang" href="../ar/altomooh/" hreflang="ar" lang="ar">العربية</a></div>
+</div></header>
+<main class="wrap">
+<div class="case-hero">
+<span class="avail cap">Case study · Live product</span>
+<h1>ALTOMOOH</h1>
+<p class="lead">A free, installable focus app in Arabic and English. Every 5 minutes of real focus lays a brick in your own 3D house.</p>
+<div class="cta-row"><a class="btn" href="https://altomooh.pages.dev/app/" target="_blank" rel="noopener">Open the app</a><a class="btn ghost" href="https://altomooh.pages.dev/" target="_blank" rel="noopener">View the landing page</a></div>
+<dl class="meta"><div><dt>Status</dt><dd>Live</dd></div><div><dt>Owner and developer</dt><dd>Ahmed Atallah</dd></div><div><dt>Platform</dt><dd>Web app, installable</dd></div><div><dt>Languages</dt><dd>Arabic and English</dd></div><div><dt>Price</dt><dd>Free</dd></div><div><dt>Your data</dt><dd>Stays on your device</dd></div></dl>
+</div>
+<section><div class="sec-head"><h2>The idea</h2><p>ALTOMOOH turns focused time into something you can see. You focus calmly, and your effort becomes a real house, brick by brick.</p></div></section>
+<section><div class="sec-head"><h2>How it works</h2><p>Three steps, one rule: every 5 minutes of recorded focus is one brick.</p></div><div class="steps three"><div class="step"><h3>Create a project and a task</h3><p>Choose what you are working on and how much time it deserves.</p></div><div class="step"><h3>Focus without distraction</h3><p>Start a 15, 30, 45 or 60 minute session, or an open one.</p></div><div class="step"><h3>Watch your house grow</h3><p>A new brick every 5 minutes. Lay 280 bricks and the house is complete.</p></div></div><div class="nums"><div><b>5</b><span>minutes per brick</span></div><div><b>280</b><span>bricks per house</span></div><div><b>23h</b><span>of focus per house</span></div><div><b>5</b><span>house styles</span></div></div></section>
+<section><div class="sec-head"><h2>What the product commits to</h2><p>These are the product’s own stated principles, as they work today.</p></div><div class="promise six"><div><h3>Honest numbers</h3><p>Insights are built only from saved sessions and are never inflated. Sessions under 60 seconds are not saved, and leftover time carries into the next session.</p></div><div><h3>Your data stays yours</h3><p>Data stays on the device and nothing is sent to a server. Export, import and erase are always available.</p></div><div><h3>Works offline</h3><p>Installs like an app on a phone or computer, in Arabic and English, and works without internet.</p></div><div><h3>A timer you can trust</h3><p>Timed sessions of 15, 30, 45 or 60 minutes, or open-ended, with soft ambient sound. It keeps counting even if the page is closed.</p></div><div><h3>Projects with real targets</h3><p>Each project has its own tasks and target time. A task completes automatically once the time is put in, and can repeat daily, weekly or monthly.</p></div><div><h3>Progress you earn</h3><p>Finish a house and a new one begins in a different style: terracotta, sandstone, limestone, charcoal and rose clay.</p></div></div></section>
+<section><div class="sec-head"><h2>Screens</h2><p>Real screenshots from the app.</p></div><div class="shots"><figure><img src="../altomooh-focus.webp" alt="ALTOMOOH focus timer screen" width="540" height="1128" loading="lazy"><figcaption>Focus timer</figcaption></figure><figure><img src="../altomooh-house.webp" alt="ALTOMOOH 3D brick house screen" width="540" height="1128" loading="lazy"><figcaption>My house</figcaption></figure><figure><img src="../altomooh-analytics.webp" alt="ALTOMOOH analytics screen with a seven-day chart" width="540" height="1128" loading="lazy"><figcaption>Analytics</figcaption></figure><figure><img src="../altomooh-home.webp" alt="ALTOMOOH home screen with the daily goal" width="540" height="1128" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="../altomooh-styles.webp" alt="ALTOMOOH house styles section on the landing page" width="540" height="1128" loading="lazy"><figcaption>House styles</figcaption></figure><figure><img src="../altomooh-landing.webp" alt="ALTOMOOH landing page hero with the 3D house" width="540" height="1060" loading="lazy"><figcaption>Landing page</figcaption></figure></div></section>
+<section><div class="sec-head"><h2>What is next</h2><p>Accounts and cross-device sync are listed in the product as coming soon. This page describes what the product does today and does not claim usage numbers.</p></div></section>
+<section id="contact"><div class="contact"><div><h2>Want something like this for your business?</h2><p class="sub">Tell me what you need and I will reply with a clear plan.</p></div><div class="chan"><a class="btn" href="#contact" data-contact="wa" rel="noopener">Open WhatsApp chat</a><a class="btn ghost" href="#contact" data-contact="mail">Send an email</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Ahmed Atallah. All rights reserved.</span><span>Web design and development</span></div></footer>
+<a class="fab" href="#contact" data-contact="wa" rel="noopener">WhatsApp</a>
+<script>
+(function(){var root=document.documentElement;
+document.getElementById("theme").addEventListener("click",function(){var d=root.getAttribute("data-theme")==="dark";root.setAttribute("data-theme",d?"light":"dark");});
+var P=["20","12","21","338462"],M=["ahmed.atallah.ib","gmail.com"];
+function go(u,b){var l=document.createElement("a");l.href=u;if(b){l.target="_blank";l.rel="noopener";}document.body.appendChild(l);l.click();l.remove();}
+document.querySelectorAll("[data-contact]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var k=a.getAttribute("data-contact");if(k==="mail"){go("mailto:"+M.join("@"),false);}else{go("https://wa.me/"+P.join(""),true);}});});
+})();
+</script>
+</body>
+</html>
